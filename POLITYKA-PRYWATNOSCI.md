@@ -7,15 +7,16 @@ Obowiązuje od 24 grudnia 2026
 Autor aplikacji nie zbiera żadnych danych o Tobie. Aplikacja nie ma własnego
 serwera, reklam ani analityki.
 
-**Co zostaje w telewizorze:** ustawienia, wpisane klucze API, Moja lista i pobrane
-obrazki. Znikają po odinstalowaniu aplikacji.
+**Co zostaje w telewizorze:** ustawienia, wpisane klucze API, Moja lista,
+tytuły otwierane i obejrzane oraz pobrane obrazki. Znikają po odinstalowaniu aplikacji.
 
 **Z kim łączy się aplikacja, żeby działać:**
-- TMDB (themoviedb.org): wysyła wpisane hasło wyszukiwania, numery otwieranych
-  tytułów i Twój klucz API. Jeśli sam połączysz konto TMDB, także zmiany na
-  Twoich listach i oceny.
-- Movie of the Night (movieofthenight.com): numer tytułu i Twój klucz API, tylko
-  gdy wpiszesz taki klucz.
+- TMDB (themoviedb.org): wpisany tekst wyszukiwania, numery otwieranych
+  tytułów, Twój klucz API, kraj i język oraz numery serwisów, których aplikacje masz
+  w telewizorze lub które wybierzesz, żeby pokazać tytuły z nich. Jeśli sam połączysz
+  konto TMDB, także zmiany na Twoich listach, tytuły obejrzane i oceny.
+- Movie of the Night (movieofthenight.com): numer tytułu, kraj i Twój klucz API,
+  tylko gdy wpiszesz taki klucz.
 - Strona internetowa serwisu, np. Prime Video: czasem aplikacja odczytuje publiczną
   stronę tytułu, żeby otworzyć właściwy film. Bez konta i bez ciasteczek.
 - GitHub (github.com): tylko w wersji spoza Google Play, mniej więcej raz na dobę
@@ -29,6 +30,11 @@ i mają własne polityki prywatności. Połączenia są szyfrowane.
 "Oglądaj w..." otwiera aplikację wybranego serwisu. Szukaj VOD nie zna Twoich
 haseł do serwisów i ich nie potrzebuje. Inne aplikacje w telewizorze pyta
 o dostępność tytułu dopiero po Twojej zgodzie, osobnej dla każdej aplikacji.
+Jeśli wybierzesz odtwarzacz IPTV, jego aplikacja dostanie tytuł do wyszukania.
+
+**Usuwanie danych:** odinstalowanie aplikacji usuwa wszystko z telewizora. Listy i oceny
+na koncie TMDB zostają tam, dopóki nie usuniesz ich na themoviedb.org. Autor aplikacji
+nie ma żadnej kopii Twoich danych.
 
 Kontakt: https://github.com/shockwave9315/szukaj-vod/issues
 
@@ -40,17 +46,19 @@ Szukaj VOD, effective 24 December 2026.
 
 The author collects no data about you. The app has no server of its own, no ads and no analytics.
 
-**Kept on the TV:** settings, the API keys you enter, My list and downloaded pictures. Uninstalling the app deletes them.
+**Kept on the TV:** settings, the API keys you enter, My list, the titles you opened or watched and downloaded pictures. Uninstalling the app deletes them.
 
 **Who the app connects to:**
-- TMDB (themoviedb.org): your search text, the ids of titles you open and your API key. If you link a TMDB account, also changes to your lists and your ratings.
-- Movie of the Night (movieofthenight.com): the title id and your API key, only if you enter such a key.
+- TMDB (themoviedb.org): your search text, the ids of titles you open, your API key, country and language, and the ids of the services whose apps are on the TV or which you choose, to show titles from them. If you link a TMDB account, also changes to your lists, watched titles and ratings.
+- Movie of the Night (movieofthenight.com): the title id, the country and your API key, only if you enter such a key.
 - A streaming service's website, e.g. Prime Video: sometimes the app reads a public title page to open the right title. No account, no cookies.
 - GitHub (github.com): only in the version from outside Google Play, about once a day to ask for a new version and to download it when you agree.
 - Picture addresses given by another app ("Continue watching", only in the version from outside Google Play) or by you in the tile settings: to download the picture.
 
 These services see the TV's IP address, as with any internet connection, and have their own privacy policies. Connections are encrypted.
 
-"Watch on..." opens the chosen service's app. Szukaj VOD never sees or needs your passwords for those services. It asks other apps on the TV whether they have a title only after you allow it, separately for each app.
+"Watch on..." opens the chosen service's app. Szukaj VOD never sees or needs your passwords for those services. It asks other apps on the TV whether they have a title only after you allow it, separately for each app. If you choose an IPTV player, its app gets the title to search for.
+
+**Deleting data:** uninstalling the app deletes everything from the TV. Lists and ratings on your TMDB account stay there until you delete them on themoviedb.org. The author has no copy of your data.
 
 Contact: https://github.com/shockwave9315/szukaj-vod/issues
