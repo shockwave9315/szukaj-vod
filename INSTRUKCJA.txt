@@ -1,4 +1,4 @@
-SZUKAJ VOD 1.2.1 - INSTRUKCJA
+SZUKAJ VOD 1.2.2 - INSTRUKCJA
 
 Jedna wyszukiwarka filmów i seriali na telewizor z Android TV / Google TV
 (Android 9 lub nowszy). Pokazuje, w którym serwisie jest dany tytuł, i otwiera
@@ -26,7 +26,7 @@ Klucze są tylko Twoje, nie podawaj ich dalej.
 
 2. ZAINSTALUJ APLIKACJĘ
 
-- Przenieś plik SzukajVOD-1.2.1.apk na telewizor: na pendrivie albo przez
+- Przenieś plik SzukajVOD-1.2.2.apk na telewizor: na pendrivie albo przez
   aplikację do przesyłania plików, np. "Send files to TV".
 - Otwórz go na telewizorze menedżerem plików.
 - Telewizor zapyta o zgodę na instalowanie z nieznanych źródeł. Zezwól na to
