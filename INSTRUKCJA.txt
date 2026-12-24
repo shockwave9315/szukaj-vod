@@ -1,0 +1,98 @@
+SZUKAJ VOD 1.2.0 - INSTRUKCJA
+
+Jedna wyszukiwarka filmów i seriali na telewizor z Android TV / Google TV
+(Android 9 lub nowszy). Pokazuje, w którym serwisie jest dany tytuł, i otwiera
+go w oficjalnej aplikacji: Netflix, Disney+, HBO Max, Prime Video, SkyShowtime.
+
+Aplikacja nie prosi o hasła do serwisów i sama niczego nie odtwarza. Nie zmienia
+ekranu głównego telewizora.
+
+
+1. ZAŁÓŻ DARMOWE KLUCZE (na komputerze lub telefonie)
+
+a) Klucz TMDB - POTRZEBNY. Stąd są opisy, plakaty i lista serwisów.
+   - Załóż konto na themoviedb.org
+   - Wejdź w Settings > API i poproś o klucz do użytku prywatnego.
+   - Skopiuj "API Key": krótki, 32 znaki. Długiego tokenu nie przepisuj.
+
+b) Klucz Streaming Availability - ZALECANY. Dzięki niemu otwiera się od razu
+   wybrany film, a nie wyszukiwarka serwisu lub sama aplikacja.
+   - Załóż konto na movieofthenight.com, dział API.
+   - Darmowy limit to 1000 zapytań miesięcznie. Zużycie widać
+     w Ustawienia > Serwisy.
+
+Klucze są tylko Twoje, nie podawaj ich dalej.
+
+
+2. ZAINSTALUJ APLIKACJĘ
+
+- Przenieś plik SzukajVOD-1.2.0.apk na telewizor: na pendrivie albo przez
+  aplikację do przesyłania plików, np. "Send files to TV".
+- Otwórz go na telewizorze menedżerem plików.
+- Telewizor zapyta o zgodę na instalowanie z nieznanych źródeł. Zezwól na to
+  dla tego menedżera plików, a po instalacji możesz zgodę cofnąć.
+- Play Protect może ostrzec, że nie zna tej aplikacji. To normalne, bo nie ma
+  jej w sklepie Google Play.
+
+
+3. PIERWSZE URUCHOMIENIE
+
+- Zainstaluj aplikacje serwisów, z których korzystasz, i zaloguj się w nich.
+- Otwórz Szukaj VOD i naciśnij OK na pasku szukania. Pojawi się okno na klucz
+  TMDB. Wpisz go i zapisz.
+  Wygodniej wpisywać z telefonu: aplikacja Google TV ma pilota z klawiaturą.
+- Wejdź w Ustawienia (zębatka) > Serwisy:
+    "Moje abonamenty" - zaznacz to, za co płacisz. Jeśli kanał, np. SkyShowtime,
+    masz dokupiony w Prime Video, wybierz pozycję "Prime Video (SkyShowtime)".
+    "Klucz linków do tytułów" - wpisz klucz Streaming Availability.
+- Aplikacja ma być po polsku, wtedy pokazuje polską ofertę serwisów. Jeśli jest
+  w innym języku, zmień go w Ustawienia > Ustawienia ogólne.
+
+
+4. JAK UŻYWAĆ
+
+- Wpisz tytuł, wybierz go i naciśnij "Oglądaj w: ...".
+- Jeśli film jest w kilku Twoich serwisach, zobaczysz je obok siebie.
+- Niżej na stronie filmu, w "Gdzie obejrzeć", są też wypożyczenie i zakup.
+- Przytrzymaj OK na plakacie, aby otworzyć skrócone menu.
+- "Odkrywaj" pokazuje popularne tytuły z Twoich serwisów.
+- Czekasz na film? Dodaj go do Mojej listy (zakładka przy filmie). Aplikacja
+  sprawdza listę raz na dobę i powie na ekranie głównym, gdy film pojawi się
+  w Twoim serwisie. Znajdziesz go też na górze "Odkrywaj".
+- Serwis może najpierw zapytać o profil. To normalne.
+
+
+5. EKRAN GŁÓWNY (tylko jeśli chcesz)
+
+Ustawienia > Ustawienia ogólne > "Używaj jako ekranu głównego TV".
+Domyślnie wyłączone. Wyłączenie przywraca poprzedni ekran. Nie każdy telewizor
+pozwala go zmienić.
+
+
+6. GDY COŚ NIE DZIAŁA
+
+- "TMDB odrzucił klucz": popraw literówkę w Ustawienia > Konto TMDB.
+- "Klucz odrzucony" w Ustawienia > Serwisy: popraw klucz Streaming Availability.
+- "Brak połączenia z TMDB": sprawdź internet w telewizorze.
+- Otwiera się sama aplikacja albo wyszukiwarka zamiast filmu: brakuje klucza
+  Streaming Availability, skończył się limit albo serwis nie podał linku.
+- Dane o dostępności bywają spóźnione, więc czasem tytułu już nie ma w serwisie.
+
+WAŻNE: otwieranie właściwego filmu było sprawdzone na telewizorze tylko
+w Prime Video. Daj znać, jak działa w Netflix, Disney+, HBO Max i SkyShowtime:
+otwiera się właściwy film, wyszukiwarka czy tylko aplikacja?
+
+
+7. AKTUALIZACJE
+
+- Raz na dobę aplikacja sprawdza na GitHubie, czy jest nowa wersja, i sama ją
+  zaproponuje. Możesz też sprawdzić: Ustawienia > Aktualizacja.
+- Naciśnij "Zainstaluj". Za pierwszym razem Android poprosi o zgodę: włącz
+  Szukaj VOD na liście i naciśnij Wstecz.
+- W okienku Androida wybierz "Zainstaluj" lub "Aktualizuj". Jeśli nic nie jest
+  zaznaczone, naciśnij w dół, a potem w prawo.
+- Aplikacja się zamknie. Otwórz ją ponownie. Ustawienia i klucze zostaną.
+
+
+Dane o filmach: TMDB. Ta aplikacja korzysta z API TMDB, ale nie jest przez TMDB
+wspierana ani certyfikowana. Dane o dostępności: JustWatch.
