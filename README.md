@@ -9,6 +9,8 @@ Aplikacja sama niczego nie odtwarza i nie prosi o hasła do serwisów.
 Jak zainstalować i skąd wziąć darmowe klucze: [INSTRUKCJA.txt](INSTRUKCJA.txt).
 Kolejne wersje aplikacja proponuje sama.
 
+[Polityka prywatności / Privacy policy](POLITYKA-PRYWATNOSCI.md)
+
 W tym repozytorium są tylko gotowe wydania. Aplikacja powstała na bazie
 [CleanYourTV UI](https://github.com/matheus-caldeira/cleanyourtv-ui) (MIT); licencje i źródła materiałów: [NOTICE](NOTICE).
 
