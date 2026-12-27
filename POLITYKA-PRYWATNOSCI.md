@@ -2,7 +2,7 @@
 
 *English version below.*
 
-Obowiązuje od 24 grudnia 2026
+Obowiązuje od 27 grudnia 2026
 
 Autor aplikacji nie zbiera żadnych danych o Tobie. Aplikacja nie ma własnego
 serwera, reklam ani analityki.
@@ -25,7 +25,11 @@ tytuły otwierane i obejrzane oraz pobrane obrazki. Znikają po odinstalowaniu a
   spoza Google Play) albo Ty sam w ustawieniach kafelków: pobranie obrazka.
 
 Serwisy te widzą adres IP telewizora, jak przy każdym połączeniu z internetem,
-i mają własne polityki prywatności. Połączenia są szyfrowane.
+i mają własne polityki prywatności. Połączenia z internetem są szyfrowane.
+
+Klucz wysłany z telefonu (od wersji 1.4.0): telewizor sam pokazuje stronę, na której go
+wklejasz. Klucz idzie prosto z telefonu do telewizora, tylko w Twojej domowej sieci i bez
+szyfrowania. Strona działa, dopóki na telewizorze widać kod, i nie pokazuje zapisanych kluczy.
 
 "Oglądaj w..." otwiera aplikację wybranego serwisu. Szukaj VOD nie zna Twoich
 haseł do serwisów i ich nie potrzebuje. Inne aplikacje w telewizorze pyta
@@ -42,7 +46,7 @@ Kontakt: https://github.com/shockwave9315/szukaj-vod/issues
 
 ## Privacy policy (English)
 
-Szukaj VOD, effective 24 December 2026.
+Szukaj VOD, effective 27 December 2026.
 
 The author collects no data about you. The app has no server of its own, no ads and no analytics.
 
@@ -55,7 +59,9 @@ The author collects no data about you. The app has no server of its own, no ads 
 - GitHub (github.com): only in the version from outside Google Play, about once a day to ask for a new version and to download it when you agree.
 - Picture addresses given by another app ("Continue watching", only in the version from outside Google Play) or by you in the tile settings: to download the picture.
 
-These services see the TV's IP address, as with any internet connection, and have their own privacy policies. Connections are encrypted.
+These services see the TV's IP address, as with any internet connection, and have their own privacy policies. Connections to the internet are encrypted.
+
+A key sent from your phone (since version 1.4.0): the TV itself serves the page where you paste it. The key goes straight from the phone to the TV, only in your home network and without encryption. The page works while the TV shows the code, and never shows the saved keys.
 
 "Watch on..." opens the chosen service's app. Szukaj VOD never sees or needs your passwords for those services. It asks other apps on the TV whether they have a title only after you allow it, separately for each app. If you choose an IPTV player, its app gets the title to search for.
 
