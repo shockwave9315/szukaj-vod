@@ -1,4 +1,4 @@
-SZUKAJ VOD 1.5.0 - INSTRUKCJA
+SZUKAJ VOD 1.6.0 - INSTRUKCJA
 
 Jedna wyszukiwarka filmów i seriali na telewizor z Android TV / Google TV
 (Android 9 lub nowszy). Pokazuje, w którym serwisie jest dany tytuł, i otwiera
@@ -10,7 +10,7 @@ ekranu głównego telewizora.
 
 1. ZAINSTALUJ APLIKACJĘ
 
-- Przenieś plik SzukajVOD-1.5.0.apk na telewizor: na pendrivie albo przez
+- Przenieś plik SzukajVOD-1.6.0.apk na telewizor: na pendrivie albo przez
   aplikację do przesyłania plików, np. "Send files to TV".
 - Otwórz go na telewizorze menedżerem plików.
 - Telewizor zapyta o zgodę na instalowanie z nieznanych źródeł. Zezwól na to
@@ -54,12 +54,15 @@ w innym języku, zmień go w Ustawienia > Ustawienia ogólne.
 - Czekasz na film? Dodaj go do Mojej listy (zakładka przy filmie). Aplikacja
   sprawdza listę raz na dobę i powie na ekranie głównym, gdy film pojawi się
   w Twoim serwisie. Znajdziesz go też na górze "Odkrywaj".
+- Zatrzymaj się na chwilę na plakacie na ekranie głównym: pojawi się krótki
+  opis, bez wchodzenia do środka.
 - Cała Moja lista jest na ekranie głównym, obok "Odkrywaj", "Filmy" i "Seriale".
 - Kolejność aplikacji na dole ekranu: Ustawienia > Półka. Naciśnij OK na
   aplikacji, przesuń ją w górę lub w dół i naciśnij OK jeszcze raz.
 - Klikanie przy naciskaniu pilota wyłączysz w Ustawienia > Ustawienia ogólne >
   "Dźwięki klawiszy".
-- Serwis może najpierw zapytać o profil. To normalne.
+- Serwis może najpierw zapytać o profil. To normalne. Jeśli po wybraniu profilu
+  film się nie otworzy, wróć do Szukaj VOD i naciśnij "Oglądaj" jeszcze raz.
 - Własny przycisk na pilocie: Ustawienia > Przyciski pilota > "Dodaj przycisk".
   Naciśnij go i wybierz, co ma otwierać. Najpierw trzeba włączyć Szukaj VOD
   w ustawieniach telewizora: Ustawienia urządzenia > Ułatwienia dostępu.
@@ -86,10 +89,9 @@ znak "!". Wybierz tę pozycję i naciśnij OK.
   adresu tego filmu.
 - Dane o dostępności bywają spóźnione, więc czasem tytułu już nie ma w serwisie.
 
-WAŻNE: otwieranie właściwego filmu było sprawdzone na telewizorze tylko
-w Prime Video i przy serialach w SkyShowtime. Daj znać, jak działa w Netflix,
-Disney+, HBO Max i przy filmach w SkyShowtime: otwiera się właściwy film,
-wyszukiwarka czy tylko aplikacja?
+WAŻNE: otwieranie właściwego filmu było sprawdzone na telewizorze w Prime Video,
+SkyShowtime i wstępnie w Netflix. Daj znać, jak działa w Disney+ i HBO Max:
+otwiera się właściwy film, wyszukiwarka czy tylko aplikacja?
 
 
 6. AKTUALIZACJE
