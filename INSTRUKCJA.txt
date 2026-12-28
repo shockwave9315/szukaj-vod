@@ -1,4 +1,4 @@
-SZUKAJ VOD 1.2.4 - INSTRUKCJA
+SZUKAJ VOD 1.5.0 - INSTRUKCJA
 
 Jedna wyszukiwarka filmów i seriali na telewizor z Android TV / Google TV
 (Android 9 lub nowszy). Pokazuje, w którym serwisie jest dany tytuł, i otwiera
@@ -8,25 +8,9 @@ Aplikacja nie prosi o hasła do serwisów i sama niczego nie odtwarza. Nie zmien
 ekranu głównego telewizora.
 
 
-1. ZAŁÓŻ DARMOWE KLUCZE (na komputerze lub telefonie)
+1. ZAINSTALUJ APLIKACJĘ
 
-a) Klucz TMDB - POTRZEBNY. Stąd są opisy, plakaty i lista serwisów.
-   - Załóż konto na themoviedb.org
-   - Wejdź w Settings > API i poproś o klucz do użytku prywatnego.
-   - Skopiuj "API Key": krótki, 32 znaki. Długiego tokenu nie przepisuj.
-
-b) Klucz Streaming Availability - ZALECANY. Dzięki niemu otwiera się od razu
-   wybrany film, a nie wyszukiwarka serwisu lub sama aplikacja.
-   - Załóż konto na movieofthenight.com, dział API.
-   - Darmowy limit to 1000 zapytań miesięcznie. Zużycie widać
-     w Ustawienia > Serwisy.
-
-Klucze są tylko Twoje, nie podawaj ich dalej.
-
-
-2. ZAINSTALUJ APLIKACJĘ
-
-- Przenieś plik SzukajVOD-1.2.4.apk na telewizor: na pendrivie albo przez
+- Przenieś plik SzukajVOD-1.5.0.apk na telewizor: na pendrivie albo przez
   aplikację do przesyłania plików, np. "Send files to TV".
 - Otwórz go na telewizorze menedżerem plików.
 - Telewizor zapyta o zgodę na instalowanie z nieznanych źródeł. Zezwól na to
@@ -35,21 +19,32 @@ Klucze są tylko Twoje, nie podawaj ich dalej.
   jej w sklepie Google Play.
 
 
-3. PIERWSZE URUCHOMIENIE
+2. PIERWSZE URUCHOMIENIE
 
-- Zainstaluj aplikacje serwisów, z których korzystasz, i zaloguj się w nich.
-- Otwórz Szukaj VOD i naciśnij OK na pasku szukania. Pojawi się okno na klucz
-  TMDB. Wpisz go i zapisz.
-  Wygodniej wpisywać z telefonu: aplikacja Google TV ma pilota z klawiaturą.
-- Wejdź w Ustawienia (zębatka) > Serwisy:
-    "Moje abonamenty" - zaznacz to, za co płacisz. Jeśli kanał, np. SkyShowtime,
-    masz dokupiony w Prime Video, wybierz pozycję "Prime Video (SkyShowtime)".
-    "Klucz linków do tytułów" - wpisz klucz Streaming Availability.
-- Aplikacja ma być po polsku, wtedy pokazuje polską ofertę serwisów. Jeśli jest
-  w innym języku, zmień go w Ustawienia > Ustawienia ogólne.
+Aplikacja sama przeprowadzi Cię przez trzy kroki. Weź telefon połączony z tym
+samym Wi-Fi co telewizor.
+
+Krok 1: klucz do szukania. Na telewizorze jest kod. Skieruj na niego aparat
+        w telefonie i otwórz stronę, która się pokaże. Strona mówi, gdzie założyć
+        darmowe konto i skąd skopiować klucz. Wklej go i naciśnij
+        "Wyślij na telewizor".
+Krok 2: klucz do otwierania tytułów. Na tej samej stronie, niżej. To drugie,
+        też darmowe konto. Bez niego Netflix czy Disney+ otworzą się na stronie
+        głównej, a nie na wybranym filmie.
+Krok 3: Twoje abonamenty. Zaznacz to, za co płacisz. Jeśli kanał, np.
+        SkyShowtime, masz dokupiony w Prime Video, wybierz pozycję
+        "Prime Video (SkyShowtime)".
+
+Każdy krok możesz pominąć i zrobić później: Ustawienia (zębatka) >
+"Czy wszystko działa?". Klucze są tylko Twoje, nie podawaj ich dalej.
+
+Zainstaluj też aplikacje serwisów, z których korzystasz, i zaloguj się w nich.
+
+Aplikacja ma być po polsku, wtedy pokazuje polską ofertę serwisów. Jeśli jest
+w innym języku, zmień go w Ustawienia > Ustawienia ogólne.
 
 
-4. JAK UŻYWAĆ
+3. JAK UŻYWAĆ
 
 - Wpisz tytuł, wybierz go i naciśnij "Oglądaj w: ...".
 - Jeśli film jest w kilku Twoich serwisach, zobaczysz je obok siebie.
@@ -59,31 +54,45 @@ Klucze są tylko Twoje, nie podawaj ich dalej.
 - Czekasz na film? Dodaj go do Mojej listy (zakładka przy filmie). Aplikacja
   sprawdza listę raz na dobę i powie na ekranie głównym, gdy film pojawi się
   w Twoim serwisie. Znajdziesz go też na górze "Odkrywaj".
+- Cała Moja lista jest na ekranie głównym, obok "Odkrywaj", "Filmy" i "Seriale".
+- Kolejność aplikacji na dole ekranu: Ustawienia > Półka. Naciśnij OK na
+  aplikacji, przesuń ją w górę lub w dół i naciśnij OK jeszcze raz.
+- Klikanie przy naciskaniu pilota wyłączysz w Ustawienia > Ustawienia ogólne >
+  "Dźwięki klawiszy".
 - Serwis może najpierw zapytać o profil. To normalne.
+- Własny przycisk na pilocie: Ustawienia > Przyciski pilota > "Dodaj przycisk".
+  Naciśnij go i wybierz, co ma otwierać. Najpierw trzeba włączyć Szukaj VOD
+  w ustawieniach telewizora: Ustawienia urządzenia > Ułatwienia dostępu.
+  Nie każdy przycisk się da: Home, zasilanie i głośność zostają telewizorowi.
 
 
-5. EKRAN GŁÓWNY (tylko jeśli chcesz)
+4. EKRAN GŁÓWNY (tylko jeśli chcesz)
 
 Ustawienia > Ustawienia ogólne > "Używaj jako ekranu głównego TV".
 Domyślnie wyłączone. Wyłączenie przywraca poprzedni ekran. Nie każdy telewizor
 pozwala go zmienić.
 
 
-6. GDY COŚ NIE DZIAŁA
+5. GDY COŚ NIE DZIAŁA
 
-- "TMDB odrzucił klucz": popraw literówkę w Ustawienia > Konto TMDB.
-- "Klucz odrzucony" w Ustawienia > Serwisy: popraw klucz Streaming Availability.
-- "Brak połączenia z TMDB": sprawdź internet w telewizorze.
-- Otwiera się sama aplikacja albo wyszukiwarka zamiast filmu: brakuje klucza
-  Streaming Availability, skończył się limit albo serwis nie podał linku.
+Zacznij od Ustawienia > "Czy wszystko działa?". Przy tym, co wymaga poprawy, jest
+znak "!". Wybierz tę pozycję i naciśnij OK.
+
+- Strona z kodu się nie otwiera: telefon musi być w tym samym Wi-Fi co telewizor.
+  Wyłącz w telefonie VPN i nie używaj sieci dla gości. Możesz też wpisać adres
+  spod kodu w przeglądarce na komputerze.
+- Serwis otwiera się na stronie głównej albo na wyszukiwarce: brakuje drugiego
+  klucza, skończył się miesięczny limit (1000 tytułów) albo serwis nie podał
+  adresu tego filmu.
 - Dane o dostępności bywają spóźnione, więc czasem tytułu już nie ma w serwisie.
 
 WAŻNE: otwieranie właściwego filmu było sprawdzone na telewizorze tylko
-w Prime Video. Daj znać, jak działa w Netflix, Disney+, HBO Max i SkyShowtime:
-otwiera się właściwy film, wyszukiwarka czy tylko aplikacja?
+w Prime Video i przy serialach w SkyShowtime. Daj znać, jak działa w Netflix,
+Disney+, HBO Max i przy filmach w SkyShowtime: otwiera się właściwy film,
+wyszukiwarka czy tylko aplikacja?
 
 
-7. AKTUALIZACJE
+6. AKTUALIZACJE
 
 - Raz na dobę aplikacja sprawdza na GitHubie, czy jest nowa wersja, i sama ją
   zaproponuje. Możesz też sprawdzić: Ustawienia > Aktualizacja.
