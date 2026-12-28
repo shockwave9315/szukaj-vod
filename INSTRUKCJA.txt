@@ -1,4 +1,4 @@
-SZUKAJ VOD 1.7.0 - INSTRUKCJA
+SZUKAJ VOD 1.7.1 - INSTRUKCJA
 
 Jedna wyszukiwarka filmów i seriali na telewizor z Android TV / Google TV
 (Android 9 lub nowszy). Pokazuje, w którym serwisie jest dany tytuł, i otwiera
@@ -10,7 +10,7 @@ ekranu głównego telewizora.
 
 1. ZAINSTALUJ APLIKACJĘ
 
-- Przenieś plik SzukajVOD-1.7.0.apk na telewizor: na pendrivie albo przez
+- Przenieś plik SzukajVOD-1.7.1.apk na telewizor: na pendrivie albo przez
   aplikację do przesyłania plików, np. "Send files to TV".
 - Otwórz go na telewizorze menedżerem plików.
 - Telewizor zapyta o zgodę na instalowanie z nieznanych źródeł. Zezwól na to
@@ -60,7 +60,8 @@ w innym języku, zmień go w Ustawienia > Ustawienia ogólne.
   krótki opis, bez wchodzenia do środka.
 - Plakaty na ekranie głównym same się zmieniają. Gdy stoisz na plakacie, czekają.
 - "Rekomendacje" to tytuły pod Ciebie: według tego, co lubisz, co oglądasz i co
-  oceniasz łapką. Aby zmienić, co lubisz, naciśnij OK na tej zakładce.
+  oceniasz łapką. Na zaznaczonym plakacie jest napisane, dlaczego go widzisz, np.
+  "Bo lubisz: Kosmos". Aby zmienić, co lubisz, naciśnij OK na tej zakładce.
 - "Obejrzane": tytuł otwarty przyciskiem "Oglądaj" trafia tam sam. Naciśnij na nim
   OK i wybierz: podobało mi się, nie dla mnie albo oznacz jako nieobejrzane.
 - Cała Moja lista też jest na ekranie głównym.
