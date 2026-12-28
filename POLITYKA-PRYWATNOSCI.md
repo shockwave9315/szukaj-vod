@@ -2,19 +2,21 @@
 
 *English version below.*
 
-Obowiązuje od 27 grudnia 2026
+Obowiązuje od 28 grudnia 2026
 
 Autor aplikacji nie zbiera żadnych danych o Tobie. Aplikacja nie ma własnego
 serwera, reklam ani analityki.
 
 **Co zostaje w telewizorze:** ustawienia, wpisane klucze API, Moja lista,
-tytuły otwierane i obejrzane oraz pobrane obrazki. Znikają po odinstalowaniu aplikacji.
+tytuły otwierane i obejrzane, łapki, to, co lubisz, oraz pobrane obrazki. Znikają po odinstalowaniu aplikacji.
 
 **Z kim łączy się aplikacja, żeby działać:**
 - TMDB (themoviedb.org): wpisany tekst wyszukiwania, numery otwieranych
   tytułów, Twój klucz API, kraj i język oraz numery serwisów, których aplikacje masz
-  w telewizorze lub które wybierzesz, żeby pokazać tytuły z nich. Jeśli sam połączysz
-  konto TMDB, także zmiany na Twoich listach, tytuły obejrzane i oceny.
+  w telewizorze lub które wybierzesz, żeby pokazać tytuły z nich. Do rekomendacji (od wersji 1.7.0)
+  także numery wybranych tematów oraz tytułów obejrzanych i polubionych. Jeśli sam połączysz
+  konto TMDB, także zmiany na Twoich listach, tytuły obejrzane, łapki i oceny. Samo
+  zapisywanie obejrzanych i łapek na koncie możesz wyłączyć.
 - Movie of the Night (movieofthenight.com): numer tytułu, kraj i Twój klucz API,
   tylko gdy wpiszesz taki klucz.
 - Strona internetowa serwisu, np. Prime Video: czasem aplikacja odczytuje publiczną
@@ -46,14 +48,14 @@ Kontakt: https://github.com/shockwave9315/szukaj-vod/issues
 
 ## Privacy policy (English)
 
-Szukaj VOD, effective 27 December 2026.
+Szukaj VOD, effective 28 December 2026.
 
 The author collects no data about you. The app has no server of its own, no ads and no analytics.
 
-**Kept on the TV:** settings, the API keys you enter, My list, the titles you opened or watched and downloaded pictures. Uninstalling the app deletes them.
+**Kept on the TV:** settings, the API keys you enter, My list, the titles you opened or watched, your thumbs, what you like and downloaded pictures. Uninstalling the app deletes them.
 
 **Who the app connects to:**
-- TMDB (themoviedb.org): your search text, the ids of titles you open, your API key, country and language, and the ids of the services whose apps are on the TV or which you choose, to show titles from them. If you link a TMDB account, also changes to your lists, watched titles and ratings.
+- TMDB (themoviedb.org): your search text, the ids of titles you open, your API key, country and language, and the ids of the services whose apps are on the TV or which you choose, to show titles from them. For the recommendations (since version 1.7.0) also the ids of the topics you picked and of titles you watched or liked. If you link a TMDB account, also changes to your lists, watched titles, thumbs and ratings. You can turn off the automatic saving of watched titles and thumbs to the account.
 - Movie of the Night (movieofthenight.com): the title id, the country and your API key, only if you enter such a key.
 - A streaming service's website, e.g. Prime Video: sometimes the app reads a public title page to open the right title. No account, no cookies.
 - GitHub (github.com): only in the version from outside Google Play, about once a day to ask for a new version and to download it when you agree.

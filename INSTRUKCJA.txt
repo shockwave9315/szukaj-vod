@@ -1,4 +1,4 @@
-SZUKAJ VOD 1.6.0 - INSTRUKCJA
+SZUKAJ VOD 1.7.0 - INSTRUKCJA
 
 Jedna wyszukiwarka filmów i seriali na telewizor z Android TV / Google TV
 (Android 9 lub nowszy). Pokazuje, w którym serwisie jest dany tytuł, i otwiera
@@ -10,7 +10,7 @@ ekranu głównego telewizora.
 
 1. ZAINSTALUJ APLIKACJĘ
 
-- Przenieś plik SzukajVOD-1.6.0.apk na telewizor: na pendrivie albo przez
+- Przenieś plik SzukajVOD-1.7.0.apk na telewizor: na pendrivie albo przez
   aplikację do przesyłania plików, np. "Send files to TV".
 - Otwórz go na telewizorze menedżerem plików.
 - Telewizor zapyta o zgodę na instalowanie z nieznanych źródeł. Zezwól na to
@@ -21,7 +21,7 @@ ekranu głównego telewizora.
 
 2. PIERWSZE URUCHOMIENIE
 
-Aplikacja sama przeprowadzi Cię przez trzy kroki. Weź telefon połączony z tym
+Aplikacja sama przeprowadzi Cię przez cztery kroki. Weź telefon połączony z tym
 samym Wi-Fi co telewizor.
 
 Krok 1: klucz do szukania. Na telewizorze jest kod. Skieruj na niego aparat
@@ -34,6 +34,8 @@ Krok 2: klucz do otwierania tytułów. Na tej samej stronie, niżej. To drugie,
 Krok 3: Twoje abonamenty. Zaznacz to, za co płacisz. Jeśli kanał, np.
         SkyShowtime, masz dokupiony w Prime Video, wybierz pozycję
         "Prime Video (SkyShowtime)".
+Krok 4: co lubisz. Zaznacz do 8 tematów, np. Kryminał, Kosmos, Na faktach.
+        Z nich powstaje zakładka "Rekomendacje".
 
 Każdy krok możesz pominąć i zrobić później: Ustawienia (zębatka) >
 "Czy wszystko działa?". Klucze są tylko Twoje, nie podawaj ich dalej.
@@ -54,9 +56,20 @@ w innym języku, zmień go w Ustawienia > Ustawienia ogólne.
 - Czekasz na film? Dodaj go do Mojej listy (zakładka przy filmie). Aplikacja
   sprawdza listę raz na dobę i powie na ekranie głównym, gdy film pojawi się
   w Twoim serwisie. Znajdziesz go też na górze "Odkrywaj".
-- Zatrzymaj się na chwilę na plakacie na ekranie głównym: pojawi się krótki
-  opis, bez wchodzenia do środka.
-- Cała Moja lista jest na ekranie głównym, obok "Odkrywaj", "Filmy" i "Seriale".
+- Plakat na ekranie głównym poszerza się, gdy na niego przejdziesz, i pokazuje
+  krótki opis, bez wchodzenia do środka.
+- Plakaty na ekranie głównym same się zmieniają. Gdy stoisz na plakacie, czekają.
+- "Rekomendacje" to tytuły pod Ciebie: według tego, co lubisz, co oglądasz i co
+  oceniasz łapką. Aby zmienić, co lubisz, naciśnij OK na tej zakładce.
+- "Obejrzane": tytuł otwarty przyciskiem "Oglądaj" trafia tam sam. Naciśnij na nim
+  OK i wybierz: podobało mi się, nie dla mnie albo oznacz jako nieobejrzane.
+- Cała Moja lista też jest na ekranie głównym.
+- Pokaz slajdów: po 10 minutach bez pilota ekran główny Szukaj VOD pokazuje duże
+  zdjęcia polecanych tytułów. OK otwiera tytuł, Wstecz zamyka. Czas zmienisz albo
+  wyłączysz w Ustawienia > Ustawienia ogólne > "Pokaz slajdów".
+- Konto TMDB nie jest potrzebne. Jeśli je połączysz (Ustawienia > Konto TMDB),
+  Moja lista, obejrzane i łapki zapiszą się też na nim i nie przepadną po zmianie
+  telewizora.
 - Kolejność aplikacji na dole ekranu: Ustawienia > Półka. Naciśnij OK na
   aplikacji, przesuń ją w górę lub w dół i naciśnij OK jeszcze raz.
 - Klikanie przy naciskaniu pilota wyłączysz w Ustawienia > Ustawienia ogólne >
